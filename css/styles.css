@@ -177,6 +177,12 @@ body {
     gap: 24px;
 }
 
+.features-icon-wrapper{
+    width: 264px;
+    height: 112px;
+    background-color: red;
+}
+
 .features-item {
     width: calc((100% - 72px) / 4);
 }
